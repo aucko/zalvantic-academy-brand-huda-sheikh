@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="600" viewBox="0 0 1400 600">
+  <rect width="1400" height="600" fill="#F7FAF8"/>
+  <text x="60" y="70" font-family="Arial" font-size="32" font-weight="700" fill="#163B31">Zalvantic + Academy relationship</text>
+  <g transform="translate(60 130)">
+    <path d="M0 90L90 0l90 90-90 90z" fill="#163B31"/>
+    <path d="M90 0l90 90H90z" fill="#6FCF97"/>
+    <path d="M90 180L0 90h90z" fill="#0D6B62"/>
+  </g>
+  <g transform="translate(260 205)" font-family="Arial" fill="#163B31">
+    <text font-size="54" font-weight="700">Zalvantic</text>
+  </g>
+  <g transform="translate(610 130)">
+    <path d="M0 90L90 0l90 90-90 90z" fill="#0D6B62"/>
+    <path d="M90 0l90 90H90z" fill="#6FCF97"/>
+    <path d="M90 180L0 90h90z" fill="#163B31"/>
+  </g>
+  <g transform="translate(810 205)" font-family="Arial" fill="#163B31">
+    <text font-size="54" font-weight="700">Zalvantic</text>
+    <text y="58" font-size="26" font-weight="700" letter-spacing="6">ACADEMY</text>
+  </g>
+</svg>
