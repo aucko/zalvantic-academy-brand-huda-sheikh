@@ -1,11 +1,17 @@
-# Recruitment Site Sitemap
+# NOVELS VERSE Storefront Sitemap
 
 - Landing
-  - Domains
-  - How it works
-  - Apply
-  - Success state
-- FAQ
-- Cohort showcase
-- Certificate verification
-- Thank you
+  - Shop
+    - Bookmarks
+    - Book covers
+    - Reading sleeves
+    - Journals
+    - Gift sets
+  - Our story
+  - Gift guide
+  - FAQ
+  - Care guide
+  - Contact
+  - Thank-you demo state
+
+The brand sells book-related accessories and gifts; it does not sell books.

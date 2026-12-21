@@ -1,6 +1,6 @@
-# Foundations Handoff
+# Brand Foundations Handoff
 
-- Palette and type roles are approved for product and social use.
-- Contrast pairs were checked before component design.
-- Illustration and photography rules provide an accessible visual boundary.
-- Grid rules are ready for the Week 5 design system.
+- Palette and typography are aligned with the NOVELS VERSE storefront.
+- Copy identifies the brand as an accessories shop and explicitly excludes books.
+- Use plum for readable text and buttons; reserve gold for highlights.
+- Product imagery should accurately show accessory scale and inclusion.

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="400" viewBox="0 0 600 400">
+  <rect width="600" height="400" rx="18" fill="#FFF9F1"/>
+  <rect x="18" y="18" width="564" height="364" rx="12" fill="none" stroke="#704664" stroke-width="2"/>
+  <text x="300" y="93" text-anchor="middle" font-family="Georgia,serif" font-size="24" font-weight="700" fill="#382132">NOVELS VERSE</text>
+  <text x="300" y="174" text-anchor="middle" font-family="Georgia,serif" font-size="34" font-weight="700" fill="#382132">A little something</text>
+  <text x="300" y="216" text-anchor="middle" font-family="Georgia,serif" font-size="34" font-weight="700" fill="#382132">for your next chapter.</text>
+  <text x="300" y="278" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" fill="#675A64">Thanks for choosing NOVELS VERSE.</text>
+  <text x="300" y="308" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" fill="#675A64">Here's to finding a happy place in your reading ritual.</text>
+  <path d="M288 343h24l-12-13z" fill="#D6A94F"/>
+</svg>

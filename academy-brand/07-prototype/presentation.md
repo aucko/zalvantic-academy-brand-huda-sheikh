@@ -1,8 +1,7 @@
 # Five-Minute Presentation
 
-1. **0:00–0:45** — Introduce Zalvantic Academy and the student/supportive brand goal.
-2. **0:45–1:30** — Show the logo, social pack and brand foundations.
-3. **1:30–2:30** — Walk through the token and component system.
-4. **2:30–4:00** — Demonstrate the landing-to-application journey.
-5. **4:00–4:45** — Explain the five-participant test and three revisions.
-6. **4:45–5:00** — Close with the reusable handoff and next production steps.
+1. **0:00–0:45** — Introduce NOVELS VERSE and the accessories-only brand promise.
+2. **0:45–1:30** — Show the open-book logo, warm palette and social launch direction.
+3. **1:30–2:30** — Explore the shop categories and product-card design.
+4. **2:30–4:00** — Demonstrate the landing, shop, gift guide and local demo bag.
+5. **4:00–5:00** — Explain what remains before launch: real products, fulfilment, checkout and privacy.

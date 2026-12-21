@@ -1,12 +1,16 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="360" viewBox="0 0 1100 360">
-  <rect width="1100" height="360" fill="#163B31"/>
-  <g transform="translate(40 40)">
-    <path d="M0 140L140 0l140 140-140 140z" fill="#F7FAF8"/>
-    <path d="M140 0l140 140H140z" fill="#6FCF97"/>
-    <path d="M140 280L0 140h140z" fill="#0D6B62"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="360" viewBox="0 0 1100 360" role="img" aria-labelledby="title description">
+  <title id="title">NOVELS VERSE reversed logo</title>
+  <desc id="description">An open book and gold bookmark beside the NOVELS VERSE wordmark on plum.</desc>
+  <rect width="1100" height="360" fill="#382132"/>
+  <g transform="translate(40 30)">
+    <path d="M12 75Q78 48 137 77V274Q78 244 12 269Z" fill="#F2E6E7"/>
+    <path d="M143 77Q204 48 268 75V269Q202 244 143 274Z" fill="#FFF9F1"/>
+    <path d="M140 78V273" fill="none" stroke="#382132" stroke-width="5"/>
+    <path d="M188 35h26v116l-13-14-13 14z" fill="#D6A94F"/>
+    <path d="M31 105q42-13 82 1M31 128q42-13 82 1M166 106q41-14 81-1M166 129q41-14 81-1" fill="none" stroke="#704664" stroke-width="4" opacity=".8"/>
   </g>
-  <g font-family="Arial, Helvetica, sans-serif" fill="#FFFFFF" transform="translate(390 145)">
-    <text font-size="58" font-weight="700">Zalvantic</text>
-    <text y="64" font-size="30" font-weight="700" letter-spacing="7">ACADEMY</text>
+  <g fill="#FFF9F1" transform="translate(370 116)">
+    <text font-family="Georgia,serif" font-size="80" font-weight="700" letter-spacing="2">NOVELS</text>
+    <text y="78" font-family="Arial,sans-serif" font-size="34" font-weight="700" letter-spacing="13" fill="#E8C67F">VERSE</text>
   </g>
 </svg>

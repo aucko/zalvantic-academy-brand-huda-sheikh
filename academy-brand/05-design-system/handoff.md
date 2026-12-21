@@ -1,6 +1,6 @@
-# Week 5 Handoff
+# Design System Handoff
 
-- CSS custom properties mirror the handoff JSON variables.
-- Component styles include default, hover, focus, error and disabled states.
-- Usage and accessibility guidance are committed.
-- The gallery is the visual source of truth for implementation.
+- CSS custom properties align with the JSON variable export.
+- Components include focus, error, hover and disabled states.
+- The gallery demonstrates product cards and reader-focused actions.
+- Product prices and descriptions are prototype content and must be confirmed before a real shop launch.

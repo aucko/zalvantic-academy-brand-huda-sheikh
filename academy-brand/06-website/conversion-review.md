@@ -1,7 +1,7 @@
-# Apply Page Conversion Review
+# Storefront Journey Review
 
-- The form asks only for name, email, domain and motivation.
-- The primary call to action appears above the form and at submit.
-- Mobile actions stack and field targets remain at least 48 px.
-- A success-style status is announced without navigating away.
-- The next revision should test completion time and field abandonment with participants.
+- The landing page clearly states the accessories-only offer and links to the shop.
+- Product cards pair each accessory name with a short benefit, prototype price and demo bag action.
+- Gift ideas and FAQs are available without requiring an account.
+- The shop prototype does not accept payment or create orders.
+- Before production, test product fit information, pricing clarity, shipping and returns content with readers.

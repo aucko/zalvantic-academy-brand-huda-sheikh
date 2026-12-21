@@ -1,32 +1,32 @@
-# Zalvantic Academy Programme Logo — Design Brief
+# NOVELS VERSE Logo Design Brief
 
 ## Audience
 
-Students exploring practical internships, including early-career learners and recent graduates.
+Readers looking for thoughtful accessories for their books and reading routines, plus people shopping for bookish gifts.
 
 ## Tone
 
-Ambitious and supportive: credible enough for employers, approachable enough for applicants.
+Literary, warm and quietly playful. The identity should feel like a welcoming reading nook, not a publisher or bookstore.
 
-## Brand relationship
+## Brand focus
 
-The Academy mark extends the Zalvantic visual family through deep green, geometric structure and a clear, forward-looking wordmark. It must remain recognisable beside the primary Zalvantic logo.
+NOVELS VERSE sells book-related accessories—bookmarks, covers, reading sleeves, journals and gifts. It does not sell books.
 
 ## Message
 
-The mark represents a structured path where learning becomes work-ready capability.
+Little details can make a reading moment feel more personal.
 
 ## Core concept
 
-A folded path or "next step" created from two interlocking forms:
+An open book paired with a ribbon bookmark:
 
-- **Forward:** a right-pointing angle communicates progression.
-- **Foundation:** a stable base communicates mentoring and structure.
-- **Community:** the open centre leaves room for more people and domains.
+- **Reading:** the open pages identify the audience and occasion.
+- **Useful detail:** the ribbon points to the small accessories the shop offers.
+- **Welcome:** rounded forms and warm colours keep the mark approachable.
 
 ## Requirements
 
-- Works in positive and reversed applications.
-- Remains legible at 24 px and on social avatars.
-- Uses one simple geometric construction.
-- Avoids gradients, fine lines and decorative details.
+- The name NOVELS VERSE must remain legible at small sizes.
+- The symbol must work alone as a social avatar or product stamp.
+- Use a one-colour version when printing in a single ink.
+- Avoid visual cues that suggest the shop publishes or sells books.

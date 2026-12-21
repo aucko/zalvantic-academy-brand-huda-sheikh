@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1080" viewBox="0 0 1080 1080">
-  <rect width="1080" height="1080" fill="#FFFFFF"/>
-  <rect x="80" y="80" width="920" height="920" rx="460" fill="#163B31"/>
-  <text x="540" y="360" text-anchor="middle" font-family="Arial" font-size="36" fill="#6FCF97">05 / 05</text>
-  <text x="540" y="510" text-anchor="middle" font-family="Arial" font-size="70" font-weight="700" fill="#FFFFFF">Ready to</text>
-  <text x="540" y="590" text-anchor="middle" font-family="Arial" font-size="70" font-weight="700" fill="#FFFFFF">build next?</text>
-  <rect x="320" y="700" width="440" height="90" rx="45" fill="#6FCF97"/>
-  <text x="540" y="758" text-anchor="middle" font-family="Arial" font-size="32" font-weight="700" fill="#163B31">APPLY TODAY</text>
+  <rect width="1080" height="1080" fill="#382132"/>
+  <text x="540" y="220" text-anchor="middle" font-family="Georgia,serif" font-size="35" fill="#E8C67F">05 / 05</text>
+  <text x="540" y="450" text-anchor="middle" font-family="Georgia,serif" font-size="82" font-weight="700" fill="#FFF9F1">For your favourite</text>
+  <text x="540" y="550" text-anchor="middle" font-family="Georgia,serif" font-size="82" font-weight="700" fill="#FFF9F1">reader.</text>
+  <rect x="330" y="670" width="420" height="78" rx="39" fill="#D6A94F"/>
+  <text x="540" y="721" text-anchor="middle" font-family="Arial,sans-serif" font-size="24" font-weight="700" letter-spacing="3" fill="#382132">EXPLORE THE SHOP</text>
+  <text x="540" y="900" text-anchor="middle" font-family="Arial,sans-serif" font-size="26" font-weight="700" letter-spacing="8" fill="#FFF9F1">NOVELS VERSE</text>
 </svg>

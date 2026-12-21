@@ -1,8 +1,10 @@
-# Responsive Test Checklist
+# Responsive and Accessibility Checks
 
-- 1440 px desktop: hero, cards and form remain in intended columns.
-- 1024 px: content fits within the 1200 px container.
-- 768 px: navigation is condensed and layouts stack.
-- 320 px: form fields and buttons remain usable without horizontal overflow.
+Run these checks at narrow mobile, tablet and desktop widths before publishing:
 
-Keyboard focus remains visible, and the application form announces validation status with `aria-live`.
+- Navigation and page content fit without horizontal scrolling.
+- Product cards stack cleanly and retain readable names, prices and actions.
+- Keyboard focus remains visible on links, buttons and form controls.
+- Form errors are announced with text as well as a visual border.
+- Product illustrations have descriptive alternative text.
+- Body copy and controls remain legible at browser zoom.

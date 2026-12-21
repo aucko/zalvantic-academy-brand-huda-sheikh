@@ -1,14 +1,18 @@
-# Programme Voice
+# NOVELS VERSE Voice
 
 ## Principles
 
-- **Ambitious:** Set clear outcomes and make progress visible.
-- **Supportive:** Explain what is possible and remove unnecessary friction.
-- **Specific:** Use concrete actions, dates and deliverables.
-- **Human:** Write in direct language, not institutional jargon.
+- **Warm:** talk like a fellow reader, never like a catalogue.
+- **Thoughtful:** explain what an accessory does and who might enjoy it.
+- **Clear:** name materials, sizes and product limits plainly.
+- **Playful, not precious:** literary touches are welcome, but clarity comes first.
 
-## Example
+## Examples
 
-**Do:** “Build a portfolio project in eight weeks, with weekly feedback.”
+**Do:** “A soft sleeve for the book coming along for the ride.”
 
-**Avoid:** “Participate in a transformative multidisciplinary capability-building journey.”
+**Avoid:** “The ultimate transformative literary lifestyle experience.”
+
+**Do:** “We make accessories for readers. Books are not for sale here.”
+
+**Avoid:** copy or imagery that suggests NOVELS VERSE is a bookstore or publisher.

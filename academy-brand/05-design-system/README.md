@@ -1,15 +1,16 @@
-# Week 5 Design System
+# NOVELS VERSE Design System
 
-The Academy design system implements the Week 3 foundations as reusable CSS tokens and components.
+Reusable tokens and components for the accessories storefront.
 
 ## Preview
 
-Open `component-gallery.html` in a browser. The gallery includes button, field, card and badge examples.
+Open `component-gallery.html` in a browser to see buttons, fields, product cards and badges.
 
 ## Core files
 
-- `tokens.css` — visual tokens
-- `components.css` — component styles
-- `variables.json` — handoff format
+- `tokens.css` — brand variables
+- `components.css` — common control and card styles
+- `variables.json` — design-token handoff format
 - `component-states.md` — state matrix
+- `accessibility.md` — accessible use notes
 - `usage.md` — implementation guidance

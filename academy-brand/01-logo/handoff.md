@@ -1,10 +1,8 @@
-# Logo Handoff Checklist
+# Logo Handoff
 
-- [x] 20 exploratory sketches committed.
-- [x] Three concepts developed in SVG.
-- [x] One final direction selected.
-- [x] Primary, reversed and symbol variants provided.
-- [x] Clear-space and minimum-size rules documented.
-- [x] Family relationship preview provided.
+- [x] Primary horizontal mark and reversed version provided.
+- [x] Standalone square symbol provided.
+- [x] Book-and-bookmark concept documented.
+- [x] Brand name and accessories-only focus clarified.
 
-The primary wordmark is a text treatment in SVG; convert it to outlines in Figma or a vector editor before final production typesetting.
+The wordmark remains live SVG text for easy editing; convert it to outlines before sending files to a print vendor.

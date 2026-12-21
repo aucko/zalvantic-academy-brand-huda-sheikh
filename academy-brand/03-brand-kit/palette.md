@@ -1,13 +1,13 @@
-# Academy Palette
+# NOVELS VERSE Palette
 
 | Token | Hex | Use |
 |---|---|---|
-| `deep-green` | `#163B31` | Primary text, navigation, dark surfaces |
-| `academy-green` | `#0D6B62` | Primary action, identity accent |
-| `growth-mint` | `#6FCF97` | Highlights, success, diagram facets |
-| `warm-white` | `#F7FAF8` | Page background, reversed negative space |
-| `soft-mist` | `#E7F1EC` | Cards, hover backgrounds |
-| `ink-muted` | `#4E675F` | Supporting text |
-| `error-red` | `#B42318` | Validation errors |
+| `deep-plum` | `#382132` | Primary text, navigation, dark surfaces |
+| `berry` | `#704664` | Secondary identity accent and links |
+| `gold` | `#D6A94F` | Highlights and decorative details |
+| `warm-cream` | `#FFF9F1` | Page background |
+| `soft-sand` | `#F3E8D9` | Cards and warm surfaces |
+| `muted-ink` | `#675A64` | Supporting text |
+| `error-red` | `#B42318` | Form errors |
 
-The palette stays inside the Zalvantic green family while introducing a fresh mint accent for learning and growth.
+Use deep plum for essential text and actions, with gold as a decorative accent rather than small body copy.

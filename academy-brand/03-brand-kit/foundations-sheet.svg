@@ -1,15 +1,24 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1400" height="900" viewBox="0 0 1400 900">
-  <rect width="1400" height="900" fill="#F7FAF8"/>
-  <text x="60" y="70" font-family="Arial" font-size="38" font-weight="700" fill="#163B31">Zalvantic Academy Foundations</text>
-  <g font-family="Arial" font-size="22">
-    <rect x="60" y="120" width="220" height="180" rx="16" fill="#163B31"/><text x="80" y="270" fill="#FFFFFF">Deep green</text>
-    <rect x="300" y="120" width="220" height="180" rx="16" fill="#0D6B62"/><text x="320" y="270" fill="#FFFFFF">Academy green</text>
-    <rect x="540" y="120" width="220" height="180" rx="16" fill="#6FCF97"/><text x="560" y="270" fill="#163B31">Growth mint</text>
-    <rect x="780" y="120" width="220" height="180" rx="16" fill="#E7F1EC"/><text x="800" y="270" fill="#163B31">Soft mist</text>
+  <rect width="1400" height="900" fill="#FFF9F1"/>
+  <text x="60" y="76" font-family="Georgia,serif" font-size="42" font-weight="700" fill="#382132">NOVELS VERSE · Brand Foundations</text>
+  <text x="60" y="118" font-family="Arial,sans-serif" font-size="22" fill="#675A64">A warm, literary home for thoughtful accessories for readers—not books.</text>
+  <g font-family="Arial,sans-serif" font-size="22">
+    <rect x="60" y="165" width="240" height="170" rx="16" fill="#382132"/><text x="82" y="302" fill="#FFF9F1">Deep plum · #382132</text>
+    <rect x="320" y="165" width="240" height="170" rx="16" fill="#704664"/><text x="342" y="302" fill="#FFF9F1">Berry · #704664</text>
+    <rect x="580" y="165" width="240" height="170" rx="16" fill="#D6A94F"/><text x="602" y="302" fill="#382132">Gold · #D6A94F</text>
+    <rect x="840" y="165" width="240" height="170" rx="16" fill="#F3E8D9"/><text x="862" y="302" fill="#382132">Soft sand</text>
+    <rect x="1100" y="165" width="240" height="170" rx="16" fill="#F2E6E7"/><text x="1122" y="302" fill="#382132">Soft blush</text>
   </g>
-  <g font-family="Arial" fill="#163B31">
-    <text x="60" y="390" font-size="64" font-weight="700">Manrope / Headings</text>
-    <text x="60" y="450" font-size="28">Inter provides clear, accessible interface copy.</text>
+  <g transform="translate(90 425)">
+    <path d="M0 26q54-24 110 0v135q-56-29-110-4z" fill="#704664"/>
+    <path d="M116 26q55-24 110 0v131q-55-27-110 4z" fill="#382132"/>
+    <path d="M113 26v135" stroke="#FFF9F1" stroke-width="4"/>
+    <path d="M145 0h23v80l-11-12-12 12z" fill="#D6A94F"/>
   </g>
-  <text x="60" y="570" font-family="Arial" font-size="28" font-weight="700" fill="#163B31">Voice: ambitious, specific, human and encouraging.</text>
+  <g font-family="Georgia,serif" fill="#382132">
+    <text x="400" y="485" font-size="62" font-weight="700">Playfair Display / Headlines</text>
+    <text x="400" y="540" font-family="Arial,sans-serif" font-size="28">DM Sans keeps product and interface copy clear.</text>
+  </g>
+  <text x="60" y="690" font-family="Arial,sans-serif" font-size="27" font-weight="700" fill="#382132">Voice: warm, thoughtful, clear and lightly playful.</text>
+  <text x="60" y="742" font-family="Arial,sans-serif" font-size="23" fill="#675A64">Show the accessory accurately. A pictured book is a prop, not an item for sale.</text>
 </svg>
