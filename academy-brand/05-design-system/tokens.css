@@ -1,0 +1,21 @@
+:root {
+  --color-deep-green:#163B31;
+  --color-academy-green:#0D6B62;
+  --color-growth-mint:#6FCF97;
+  --color-warm-white:#F7FAF8;
+  --color-soft-mist:#E7F1EC;
+  --color-muted:#4E675F;
+  --color-error:#B42318;
+  --space-1:4px;
+  --space-2:8px;
+  --space-3:16px;
+  --space-4:24px;
+  --space-6:32px;
+  --space-8:48px;
+  --radius-sm:8px;
+  --radius-md:16px;
+  --radius-pill:999px;
+  --shadow-card:0 12px 32px rgba(22,59,49,.10);
+  --font-heading:"Manrope",Arial,sans-serif;
+  --font-body:"Inter",Arial,sans-serif;
+}
