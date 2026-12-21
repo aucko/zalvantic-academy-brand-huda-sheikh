@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="900" viewBox="0 0 1400 900">
+  <rect width="1400" height="900" fill="#F7FAF8"/>
+  <text x="60" y="70" font-family="Arial" font-size="38" font-weight="700" fill="#163B31">Zalvantic Academy Foundations</text>
+  <g font-family="Arial" font-size="22">
+    <rect x="60" y="120" width="220" height="180" rx="16" fill="#163B31"/><text x="80" y="270" fill="#FFFFFF">Deep green</text>
+    <rect x="300" y="120" width="220" height="180" rx="16" fill="#0D6B62"/><text x="320" y="270" fill="#FFFFFF">Academy green</text>
+    <rect x="540" y="120" width="220" height="180" rx="16" fill="#6FCF97"/><text x="560" y="270" fill="#163B31">Growth mint</text>
+    <rect x="780" y="120" width="220" height="180" rx="16" fill="#E7F1EC"/><text x="800" y="270" fill="#163B31">Soft mist</text>
+  </g>
+  <g font-family="Arial" fill="#163B31">
+    <text x="60" y="390" font-size="64" font-weight="700">Manrope / Headings</text>
+    <text x="60" y="450" font-size="28">Inter provides clear, accessible interface copy.</text>
+  </g>
+  <text x="60" y="570" font-family="Arial" font-size="28" font-weight="700" fill="#163B31">Voice: ambitious, specific, human and encouraging.</text>
+</svg>
