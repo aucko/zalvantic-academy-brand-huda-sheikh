@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="280" height="280" viewBox="0 0 280 280">
+  <rect width="280" height="280" rx="56" fill="#F7FAF8"/>
+  <g transform="translate(0 0)">
+    <path d="M0 140L140 0l140 140-140 140z" fill="#0D6B62"/>
+    <path d="M140 0l140 140H140z" fill="#6FCF97"/>
+    <path d="M140 280L0 140h140z" fill="#163B31"/>
+  </g>
+</svg>
