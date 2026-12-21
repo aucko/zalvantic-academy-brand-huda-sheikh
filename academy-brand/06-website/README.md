@@ -14,3 +14,7 @@ Open `main-pages/landing.html` in a browser. Use the navigation links to visit a
 - Apply
 
 The Apply page includes required-field, email and submit-state handling.
+
+## Sub-pages
+
+The `sub-pages/` folder contains FAQ, cohort showcase, certificate verification and thank-you states.

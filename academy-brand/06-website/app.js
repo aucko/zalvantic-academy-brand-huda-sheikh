@@ -12,3 +12,19 @@ if(form){
   form.querySelector('.form-status').textContent=valid?'Application ready. Thank you for applying!':'Please complete every field correctly.';
  });
 }
+
+const verifyForm=document.querySelector('#verify-form');
+if(verifyForm){
+ verifyForm.addEventListener('submit',(event)=>{
+  event.preventDefault();
+  const input=verifyForm.querySelector('[required]');
+  const status=verifyForm.querySelector('.form-status');
+  if(!input.value.trim()){
+   input.classList.add('field-error');
+   status.textContent='Enter a certificate ID.';
+   return;
+  }
+  input.classList.remove('field-error');
+  status.textContent='This is a valid demo credential format.';
+ });
+}
