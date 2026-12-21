@@ -1,10 +1,11 @@
-# Main Page Specifications
+# Storefront Page Specifications
 
 | Page | Desktop | Mobile |
 |---|---|---|
-| Landing | 1200 px content, two-column hero | Stacked, 42 px heading |
-| Domains | Three domain cards | Single-column cards |
-| How it works | Four-step grid | Single-column steps |
-| Apply | Two-column copy and form | Stacked form |
+| Landing | Editorial split hero, featured categories | Stacked hero and category cards |
+| Shop | Three-column product grid with price and demo add action | Single-column product cards |
+| Our story | Three story cards and shop call to action | Stacked cards |
+| Contact | Two-column introduction and labelled form | Stacked form |
+| Gift guide | Three reader-gift ideas | Stacked cards |
 
-Each page has a persistent header, primary navigation and application conversion link.
+Every page uses the shared navigation and responsive design tokens. All shopping and contact behavior is prototype-only.

@@ -1,13 +1,6 @@
-# Form States
+# Contact Form States
 
-## Application
-
-- Default: all fields empty and label visible.
-- Error: invalid field receives red border and text status.
-- Success: thank-you page confirms receipt.
-
-## Verification
-
-- Default: ID field with example.
-- Error: missing ID prompts correction.
-- Success: demo credential format is confirmed.
+- Empty required fields receive a visible error border and clear status text.
+- Invalid email addresses are rejected using the browser's email validity check.
+- A valid submission displays a note that the prototype form is not connected.
+- No personal information is transmitted or stored by the form.

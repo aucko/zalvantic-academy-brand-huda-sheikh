@@ -1,17 +1,21 @@
-# Usability Test Plan
+# Storefront Usability Test Plan
 
 ## Participants
 
-Five synthetic participant profiles representing students and early-career learners. No real personal data was collected.
+Recruit readers who shop online for themselves or for book-loving friends. Do not collect unnecessary personal information.
 
 ## Tasks
 
-1. Find the available programme domains.
-2. Understand the eight-week process.
-3. Complete the application form.
-4. Recover from an invalid email.
-5. Find the thank-you confirmation.
+1. Explain what NOVELS VERSE sells and whether books are included.
+2. Find a bookmark and a reading sleeve.
+3. Add an accessory to the demo bag.
+4. Find an accessory gift idea for a reader.
+5. Locate the product care guidance.
 
-## Success
+## Success criteria
 
-A participant completes the journey without unprompted navigation help and understands the next step.
+Participants can identify the accessories-only offer, find the requested category and understand that the bag is a prototype rather than checkout.
+
+## Status
+
+This is a proposed test plan. No participant testing is claimed by this document.

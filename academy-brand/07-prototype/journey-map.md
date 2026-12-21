@@ -1,7 +1,10 @@
-# Apply Journey Map
+# Storefront Journey Map
 
-Landing → Domains → How it works → Apply → Thank you
+Prototype entry → Landing → Shop → Add accessory to demo bag
 
-Alternate entry:
+Alternate paths:
 
-Landing → Apply → Domains → How it works → Apply
+- Landing → Gift guide → Shop category
+- Landing → Our story → Shop
+- Shop → FAQ or care guide → Shop
+- Any page → Contact form demo

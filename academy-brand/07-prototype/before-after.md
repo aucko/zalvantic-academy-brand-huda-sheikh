@@ -1,9 +1,9 @@
-# Before and After Revisions
+# Rebrand Changes
 
-| Area | Before | After |
+| Area | Previous concept | NOVELS VERSE direction |
 |---|---|---|
-| Domain selection | Only a general domain link | Landing provides a direct secondary "Explore domains" action |
-| Mobile Apply heading | Long 64 px desktop heading | Responsive 42 px mobile heading |
-| Email field | Generic placeholder | Placeholder includes the expected format `you@example.com` |
-
-These revisions address the three highest-frequency findings from the five-participant test.
+| Brand | Internship programme | Online shop for reading accessories |
+| Offer | Applications and learning tracks | Bookmarks, covers, sleeves, journals and gifts |
+| Journey | Landing to application | Landing to shop, gift guide and demo bag |
+| Visual identity | Green growth palette and path mark | Warm cream, plum, berry, gold and open-book mark |
+| Scope clarity | Programme details | Explicitly states that books are not sold |

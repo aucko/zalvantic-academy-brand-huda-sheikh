@@ -1,8 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1080" viewBox="0 0 1080 1080">
-  <rect width="1080" height="1080" fill="#F7FAF8"/><rect x="80" y="80" width="920" height="920" rx="36" fill="#FFFFFF" stroke="#163B31" stroke-width="10"/>
-  <text x="540" y="210" text-anchor="middle" font-family="Arial" font-size="36" fill="#0D6B62">01 / 05</text>
-  <text x="540" y="470" text-anchor="middle" font-family="Arial" font-size="76" font-weight="700" fill="#163B31">Learn by</text>
-  <text x="540" y="555" text-anchor="middle" font-family="Arial" font-size="76" font-weight="700" fill="#163B31">building.</text>
-  <text x="540" y="700" text-anchor="middle" font-family="Arial" font-size="30" fill="#4E675F">A practical 8-week internship</text>
-  <text x="540" y="880" text-anchor="middle" font-family="Arial" font-size="24" font-weight="700" fill="#0D6B62">ZALVANTIC ACADEMY</text>
+  <rect width="1080" height="1080" fill="#FFF9F1"/>
+  <rect x="70" y="70" width="940" height="940" rx="34" fill="#F2E6E7"/>
+  <text x="540" y="200" text-anchor="middle" font-family="Georgia,serif" font-size="35" fill="#704664">01 / 05</text>
+  <text x="540" y="430" text-anchor="middle" font-family="Georgia,serif" font-size="76" font-weight="700" fill="#382132">Make room for</text>
+  <text x="540" y="525" text-anchor="middle" font-family="Georgia,serif" font-size="76" font-weight="700" fill="#382132">one more chapter.</text>
+  <text x="540" y="680" text-anchor="middle" font-family="Arial,sans-serif" font-size="31" fill="#675A64">Thoughtful accessories for readers</text>
+  <text x="540" y="880" text-anchor="middle" font-family="Arial,sans-serif" font-size="26" font-weight="700" letter-spacing="8" fill="#704664">NOVELS VERSE</text>
 </svg>

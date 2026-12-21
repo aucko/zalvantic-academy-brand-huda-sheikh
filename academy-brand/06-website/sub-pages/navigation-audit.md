@@ -1,7 +1,5 @@
-# Navigation Audit
+# Supporting Page Navigation Audit
 
-- Landing links to Domains, How it works and Apply.
-- Domains and How it works each link back to the primary navigation.
-- Apply submits to the thank-you state in the final prototype.
-- FAQ, cohort showcase and verification use the same header.
-- Certificate verification is visually aligned with the chosen certificate palette and hierarchy.
+- FAQ, gift guide and care guide use the shared NOVELS VERSE header and footer.
+- Navigation labels describe the accessories storefront rather than a programme.
+- All links stay within this static site and do not imply a functioning checkout.

@@ -1,5 +1,6 @@
-# Week 7 Handoff
+# Storefront Supporting Pages
 
-- FAQ, cohort showcase, certificate verification and thank-you pages are complete.
-- Application and verification states include accessible feedback.
-- Navigation and sitemap checks cover all main and sub-pages.
+- FAQ clarifies that the shop sells accessories and does not sell books.
+- Gift guide groups accessories by reader and use case.
+- Care guide gives cautious general advice and defers to product-specific labels.
+- Thank-you page is an informational prototype state, not an order confirmation.

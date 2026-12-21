@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1080" viewBox="0 0 1080 1080">
+  <rect width="1080" height="1080" fill="#F2E6E7"/>
+  <circle cx="540" cy="470" r="310" fill="#FFF9F1"/>
+  <text x="540" y="230" text-anchor="middle" font-family="Arial,sans-serif" font-size="25" font-weight="700" letter-spacing="6" fill="#704664">A LITTLE WORLD FOR BOOK LOVERS</text>
+  <text x="540" y="430" text-anchor="middle" font-family="Georgia,serif" font-size="69" font-weight="700" fill="#382132">Good company</text>
+  <text x="540" y="515" text-anchor="middle" font-family="Georgia,serif" font-size="69" font-weight="700" fill="#382132">for your next read.</text>
+  <text x="540" y="650" text-anchor="middle" font-family="Arial,sans-serif" font-size="28" fill="#675A64">Bookmarks · Covers · Sleeves · Journals</text>
+  <text x="540" y="815" text-anchor="middle" font-family="Arial,sans-serif" font-size="29" font-weight="700" letter-spacing="8" fill="#704664">NOVELS VERSE</text>
+  <text x="540" y="900" text-anchor="middle" font-family="Arial,sans-serif" font-size="20" fill="#675A64">Thoughtful accessories, not books.</text>
+</svg>

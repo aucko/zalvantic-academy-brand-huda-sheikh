@@ -1,44 +1,32 @@
-# Zalvantic Academy Brand
+# NOVELS VERSE
 
-A complete brand, certificate and recruitment website package for the Zalvantic internship programme.
+NOVELS VERSE is an online brand for book lovers, offering reading accessories and gifts—not books. The collection includes bookmarks, book covers, reading sleeves, journals and thoughtful extras for a reader's next chapter.
 
-## Project overview
+## Preview the shop prototype
 
-This repository delivers the Academy identity, social assets, brand kit, certificates, design system, responsive recruitment pages and clickable prototype.
+1. Download and extract this repository, or open it in your code editor.
+2. Open a terminal in the extracted repository folder (the folder containing `README.md`).
+3. Run `py -m http.server 8000` on Windows, or `python3 -m http.server 8000` on macOS/Linux.
+4. Visit `http://localhost:8000/academy-brand/07-prototype/prototype.html`.
 
-## Run or preview
+You can also open `academy-brand/06-website/main-pages/landing.html` directly in a browser. The prototype is static: add-to-bag interactions are demonstrations, and it does not process orders, payments, contact messages or personal data.
 
-Open `academy-brand/07-prototype/prototype.html` in a browser. To serve the complete repository:
+## Brand direction
 
-```bash
-python3 -m http.server 8000
-```
+- **Name:** NOVELS VERSE
+- **Promise:** thoughtful little extras for the reading ritual
+- **Products:** book accessories and gifts; books are not sold
+- **Look and feel:** warm cream, deep plum, soft berry and golden details
+- **Typography:** Playfair Display for expressive headlines and DM Sans for clear interface copy
 
-Then visit `http://localhost:8000/academy-brand/07-prototype/prototype.html`.
+## Repository map
 
-## Design summary
+- `academy-brand/01-logo/` — logo concepts, selected mark and usage guidance
+- `academy-brand/02-banners-and-social/` — store launch and social graphics
+- `academy-brand/03-brand-kit/` — brand foundations and guidelines
+- `academy-brand/04-packaging/` — package inserts and print notes
+- `academy-brand/05-design-system/` — tokens, components and accessibility notes
+- `academy-brand/06-website/` — responsive storefront pages and supporting information
+- `academy-brand/07-prototype/` — clickable entry point, journey and handoff
 
-- Deep green `#163B31`, academy green `#0D6B62` and growth mint `#6FCF97`
-- Manrope headings and Inter interface copy
-- Geometric Academy mark based on a forward path
-- 8-point spacing grid and reusable component states
-- Responsive HTML prototypes for desktop and mobile
-
-## Weekly pull requests
-
-- [Week 1: Create the programme’s mark](https://github.com/aucko/zalvantic-academy-brand-huda-sheikh/pull/1)
-- [Week 2: Announce the programme](https://github.com/aucko/zalvantic-academy-brand-huda-sheikh/pull/2)
-- [Week 3: Define the programme’s look](https://github.com/aucko/zalvantic-academy-brand-huda-sheikh/pull/3)
-- [Week 4: Package the brand and design certificates](https://github.com/aucko/zalvantic-academy-brand-huda-sheikh/pull/4)
-- [Week 5: Build the website toolbox](https://github.com/aucko/zalvantic-academy-brand-huda-sheikh/pull/5)
-- [Week 6: Design the recruitment pages](https://github.com/aucko/zalvantic-academy-brand-huda-sheikh/pull/6)
-- [Week 7: Complete the site](https://github.com/aucko/zalvantic-academy-brand-huda-sheikh/pull/7)
-- [Week 8: Test and hand over](https://github.com/aucko/zalvantic-academy-brand-huda-sheikh/pull/8)
-
-## Learning notes
-
-I learned that clear brand foundations, measured tokens and documented states make later design work faster and more consistent. The main remaining production step is replacing the synthetic form and verification behavior with a secure backend.
-
-## Repository structure
-
-See `academy-brand/` for all weekly exports, source previews and handoff documents.
+The `academy-brand/` folder name is retained so the original prototype URL continues to work.

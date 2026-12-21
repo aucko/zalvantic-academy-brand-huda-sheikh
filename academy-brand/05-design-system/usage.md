@@ -2,12 +2,16 @@
 
 ## Buttons
 
-Use one primary action per section. Use secondary actions for reversible or less important next steps. Do not place a disabled control before explaining why it is unavailable.
+Use one clear primary action per section. Use secondary actions for discovery or supporting information. Buttons must have a visible keyboard-focus state.
 
 ## Fields
 
-Labels stay above fields. Error text appears immediately below and never relies on colour alone.
+Keep labels above fields. Show error text alongside the error state and never communicate errors by colour alone.
 
-## Cards
+## Product cards
 
-Use cards for distinct programmes or outcomes. Keep one headline, one supporting line and one action per card.
+Show an accurate product name, short description, price and action. Keep books pictured as props clearly distinct from the accessories being offered.
+
+## Badges
+
+Use badges for short product descriptors such as “BOOKMARK” or “READING JOURNAL”.

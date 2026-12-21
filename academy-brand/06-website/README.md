@@ -1,20 +1,17 @@
-# Week 6 Recruitment Main Pages
+# NOVELS VERSE Storefront
 
-The main recruitment pages are static HTML and use the shared CSS system.
+Responsive static pages for an online shop selling reading accessories and gifts—not books.
 
 ## Preview
 
-Open `main-pages/landing.html` in a browser. Use the navigation links to visit all four pages.
+Open `main-pages/landing.html` in a browser. Use the navigation to explore the shop, brand story and gift guide.
 
 ## Pages
 
-- Landing
-- Domains
-- How it works
-- Apply
+- Landing — brand introduction and featured categories
+- Shop — bookmarks, book covers, reading sleeves, journals and gifts
+- Our story — what the brand offers and why
+- Contact — demo contact form with client-side validation
+- Gift guide, FAQ, care guide and thank-you state
 
-The Apply page includes required-field, email and submit-state handling.
-
-## Sub-pages
-
-The `sub-pages/` folder contains FAQ, cohort showcase, certificate verification and thank-you states.
+The add-to-bag interaction is a local demo only. There is no checkout, payment processing, order submission or connected contact endpoint.

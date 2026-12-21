@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="560" viewBox="0 0 1440 560">
+  <rect width="1440" height="560" fill="#FFF9F1"/>
+  <path d="M0 0h1440v560H0z" fill="#F3E8D9"/>
+  <circle cx="1120" cy="280" r="210" fill="#F2E6E7"/>
+  <path d="M980 211q66-27 137 0v157q-71-32-137 0z" fill="#704664"/>
+  <path d="M1120 211q72-27 138 0v157q-66-32-138 0z" fill="#382132"/>
+  <path d="M1120 211v157" stroke="#FFF9F1" stroke-width="4"/>
+  <path d="M1155 175h22v95l-11-11-11 11z" fill="#D6A94F"/>
+  <text x="90" y="120" font-family="Arial,sans-serif" font-size="23" font-weight="700" letter-spacing="7" fill="#704664">NOVELS VERSE</text>
+  <text x="90" y="245" font-family="Georgia,serif" font-size="66" font-weight="700" fill="#382132">Little things for</text>
+  <text x="90" y="325" font-family="Georgia,serif" font-size="66" font-weight="700" fill="#382132">long reads.</text>
+  <text x="90" y="402" font-family="Arial,sans-serif" font-size="25" fill="#675A64">Thoughtful accessories for the books you already own.</text>
+  <text x="90" y="460" font-family="Arial,sans-serif" font-size="20" font-weight="700" fill="#704664">BOOKMARKS · COVERS · SLEEVES · JOURNALS</text>
+</svg>

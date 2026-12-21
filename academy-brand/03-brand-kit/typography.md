@@ -1,14 +1,14 @@
 # Typography
 
-Use **Manrope** for headings and **Inter** for interface copy. Both are available from Google Fonts and support international characters.
+Use **Playfair Display** for expressive headlines and **DM Sans** for interface and product copy. Georgia and Arial remain sensible system fallbacks.
 
 | Style | Typeface | Size / line-height | Weight |
 |---|---|---:|---:|
-| Display | Manrope | 64 / 72 px | 700 |
-| H1 | Manrope | 48 / 56 px | 700 |
-| H2 | Manrope | 36 / 44 px | 700 |
-| H3 | Manrope | 24 / 32 px | 700 |
-| Body | Inter | 16 / 26 px | 400 |
-| Label | Inter | 14 / 20 px | 600 |
+| Display | Playfair Display | 64 / 72 px | 700 |
+| H1 | Playfair Display | 48 / 56 px | 700 |
+| H2 | Playfair Display | 32 / 40 px | 700 |
+| H3 | Playfair Display | 24 / 32 px | 600 |
+| Body | DM Sans | 16 / 26 px | 400 |
+| Label | DM Sans | 14 / 20 px | 700 |
 
-Do not use more than two type families or set body copy below 16 px on mobile.
+Use no more than two type families and keep body copy at 16 px or larger on mobile.

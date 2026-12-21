@@ -1,12 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="600" viewBox="0 0 900 600">
-  <rect width="900" height="600" fill="#F7FAF8"/>
-  <g transform="translate(100 120)">
-    <path d="M0 210L210 0l210 210-210 210z" fill="#0D6B62"/>
-    <path d="M210 0l210 210H210z" fill="#6FCF97"/>
-    <path d="M210 420L0 210h210z" fill="#163B31"/>
-  </g>
-  <g font-family="Arial, sans-serif" fill="#163B31" transform="translate(520 245)">
-    <text font-size="44" font-weight="700">Zalvantic</text>
-    <text y="58" font-size="30" letter-spacing="5">ACADEMY</text>
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="360" viewBox="0 0 520 360">
+  <rect width="520" height="360" fill="#FFF9F1"/>
+  <text x="34" y="46" font-family="Arial,sans-serif" font-size="16" font-weight="700" letter-spacing="3" fill="#704664">CONCEPT 01 · OPEN PAGES</text>
+  <path d="M92 108q54-24 110 0v145q-56-29-110-4z" fill="#704664"/>
+  <path d="M208 108q55-24 110 0v141q-55-27-110 4z" fill="#382132"/>
+  <path d="M205 108v145" stroke="#FFF9F1" stroke-width="4"/>
+  <path d="M239 83h23v86l-11-12-12 12z" fill="#D6A94F"/>
+  <text x="382" y="165" text-anchor="middle" font-family="Georgia,serif" font-size="22" font-weight="700" fill="#382132">NOVELS</text>
+  <text x="382" y="199" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" font-weight="700" letter-spacing="5" fill="#704664">VERSE</text>
 </svg>
