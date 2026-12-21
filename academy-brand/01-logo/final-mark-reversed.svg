@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="360" viewBox="0 0 1100 360">
+  <rect width="1100" height="360" fill="#163B31"/>
+  <g transform="translate(40 40)">
+    <path d="M0 140L140 0l140 140-140 140z" fill="#F7FAF8"/>
+    <path d="M140 0l140 140H140z" fill="#6FCF97"/>
+    <path d="M140 280L0 140h140z" fill="#0D6B62"/>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#FFFFFF" transform="translate(390 145)">
+    <text font-size="58" font-weight="700">Zalvantic</text>
+    <text y="64" font-size="30" font-weight="700" letter-spacing="7">ACADEMY</text>
+  </g>
+</svg>
