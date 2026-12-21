@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1122" height="794" viewBox="0 0 1122 794">
+  <rect width="1122" height="794" fill="#FFFFFF"/>
+  <rect x="42" y="42" width="1038" height="710" fill="none" stroke="#0D6B62" stroke-width="12"/>
+  <circle cx="561" cy="85" r="44" fill="#6FCF97"/>
+  <g id="CERTIFICATE_TEXT" font-family="Arial">
+    <text id="PROGRAMME_NAME" x="561" y="170" text-anchor="middle" font-size="34" font-weight="700" fill="#0D6B62">ZALVANTIC ACADEMY</text>
+    <text x="561" y="275" text-anchor="middle" font-size="64" font-weight="700" fill="#163B31">Certificate of Completion</text>
+    <text x="561" y="350" text-anchor="middle" font-size="24" fill="#4E675F">Awarded to</text>
+    <text id="RECIPIENT_NAME" x="561" y="430" text-anchor="middle" font-size="54" font-weight="700" fill="#163B31">[RECIPIENT NAME]</text>
+    <text id="DOMAIN" x="561" y="500" text-anchor="middle" font-size="28" fill="#4E675F">[DOMAIN]</text>
+    <text id="COMPLETION_DATE" x="561" y="540" text-anchor="middle" font-size="22" fill="#4E675F">[COMPLETION DATE]</text>
+  </g>
+  <rect id="QR_CODE_PLACEHOLDER" x="930" y="590" width="120" height="120" fill="#F7FAF8" stroke="#163B31" stroke-width="3"/>
+  <text x="990" y="725" text-anchor="middle" font-family="Arial" font-size="16" fill="#163B31">VERIFY</text>
+  <g id="SIGNATURE_AREA"><line x1="120" y1="630" x2="410" y2="630" stroke="#163B31"/><text x="265" y="665" text-anchor="middle" font-family="Arial" font-size="18" fill="#163B31">PROGRAMME DIRECTOR</text></g>
+</svg>
