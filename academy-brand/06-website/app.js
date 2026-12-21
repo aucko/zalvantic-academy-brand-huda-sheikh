@@ -1,7 +1,6 @@
 const form=document.querySelector('#application-form');
 if(form){
  form.addEventListener('submit',(event)=>{
-  event.preventEvent?.();
   event.preventDefault();
   const fields=[...form.querySelectorAll('[required]')];
   let valid=true;
