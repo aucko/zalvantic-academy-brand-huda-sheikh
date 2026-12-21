@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1080" viewBox="0 0 1080 1080">
+  <rect width="1080" height="1080" fill="#F7FAF8"/>
+  <text x="540" y="210" text-anchor="middle" font-family="Arial" font-size="36" fill="#0D6B62">04 / 05</text>
+  <text x="540" y="390" text-anchor="middle" font-family="Arial" font-size="58" font-weight="700" fill="#163B31">What you’ll leave with</text>
+  <g fill="#163B31" font-family="Arial" font-size="34">
+    <circle cx="300" cy="550" r="18" fill="#6FCF97"/><text x="350" y="562">Real portfolio work</text>
+    <circle cx="300" cy="650" r="18" fill="#6FCF97"/><text x="350" y="662">Weekly feedback</text>
+    <circle cx="300" cy="750" r="18" fill="#6FCF97"/><text x="350" y="762">A completion certificate</text>
+  </g>
+</svg>
