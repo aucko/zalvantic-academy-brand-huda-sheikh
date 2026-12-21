@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1080" viewBox="0 0 1080 1080">
+  <rect width="1080" height="1080" fill="#163B31"/>
+  <text x="540" y="210" text-anchor="middle" font-family="Arial" font-size="36" fill="#6FCF97">03 / 05</text>
+  <text x="540" y="430" text-anchor="middle" font-family="Arial" font-size="64" font-weight="700" fill="#FFFFFF">Eight focused</text>
+  <text x="540" y="510" text-anchor="middle" font-family="Arial" font-size="64" font-weight="700" fill="#FFFFFF">weeks.</text>
+  <circle cx="540" cy="710" r="150" fill="#6FCF97"/>
+  <text x="540" y="735" text-anchor="middle" font-family="Arial" font-size="110" font-weight="700" fill="#163B31">8</text>
+</svg>
