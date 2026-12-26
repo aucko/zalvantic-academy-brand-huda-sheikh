@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="360" viewBox="0 0 1100 360" role="img" aria-labelledby="title description">
+  <title id="title">NOVELS VERSE</title>
+  <desc id="description">An open book and gold bookmark beside the NOVELS VERSE wordmark.</desc>
+  <rect width="1100" height="360" fill="#FFF9F1"/>
+  <g transform="translate(40 30)">
+    <path d="M12 75Q78 48 137 77V274Q78 244 12 269Z" fill="#704664"/>
+    <path d="M143 77Q204 48 268 75V269Q202 244 143 274Z" fill="#382132"/>
+    <path d="M140 78V273" fill="none" stroke="#FFF9F1" stroke-width="5"/>
+    <path d="M188 35h26v116l-13-14-13 14z" fill="#D6A94F"/>
+    <path d="M31 105q42-13 82 1M31 128q42-13 82 1M166 106q41-14 81-1M166 129q41-14 81-1" fill="none" stroke="#FFF9F1" stroke-width="4" opacity=".8"/>
+  </g>
+  <g fill="#382132" transform="translate(370 116)">
+    <text font-family="Georgia,serif" font-size="80" font-weight="700" letter-spacing="2">NOVELS</text>
+    <text y="78" font-family="Arial,sans-serif" font-size="34" font-weight="700" letter-spacing="13" fill="#704664">VERSE</text>
+  </g>
+</svg>

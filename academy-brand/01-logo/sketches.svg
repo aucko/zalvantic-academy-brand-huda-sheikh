@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="600" viewBox="0 0 1000 600">
+  <rect width="1000" height="600" fill="#FFF9F1"/>
+  <text x="50" y="62" font-family="Georgia,serif" font-size="34" font-weight="700" fill="#382132">Book-inspired identity explorations</text>
+  <g transform="translate(65 120)" fill="none" stroke="#704664" stroke-width="5">
+    <path d="M0 20q42-18 84 0v116q-42-21-84-2zM88 20q42-18 84 0v114q-42-19-84 2z"/>
+    <path d="M220 20h150v122H220zM295 20v122"/>
+    <path d="M430 22q40-18 80 0v112q-40-18-80 0zM514 22q40-18 80 0v112q-40-18-80 0z"/>
+    <path d="M670 15q42-18 84 0v125q-42-21-84-2zM758 15q42-18 84 0v123q-42-19-84 2z"/>
+  </g>
+  <g font-family="Arial,sans-serif" font-size="20" fill="#382132">
+    <text x="72" y="310">Open pages</text><text x="285" y="310">Bookplate</text><text x="496" y="310">Page and star</text><text x="736" y="310">Bookmark ribbon</text>
+  </g>
+  <text x="50" y="408" font-family="Arial,sans-serif" font-size="23" font-weight="700" fill="#704664">Selected direction: open book + ribbon bookmark.</text>
+  <text x="50" y="458" font-family="Arial,sans-serif" font-size="20" fill="#675A64">The identity signals a reading ritual and its accessories—not a book publisher or bookstore.</text>
+</svg>
