@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1920" viewBox="0 0 1080 1920">
+  <rect width="1080" height="1920" fill="#FFF9F1"/>
+  <rect x="70" y="70" width="940" height="1780" rx="38" fill="#F2E6E7"/>
+  <text x="540" y="220" text-anchor="middle" font-family="Arial,sans-serif" font-size="28" font-weight="700" letter-spacing="9" fill="#704664">NOVELS VERSE</text>
+  <text x="540" y="630" text-anchor="middle" font-family="Georgia,serif" font-size="78" font-weight="700" fill="#382132">Your next reading</text>
+  <text x="540" y="730" text-anchor="middle" font-family="Georgia,serif" font-size="78" font-weight="700" fill="#382132">ritual starts here.</text>
+  <path d="M330 950q103-42 207 0v238q-104-48-207-5z" fill="#704664"/>
+  <path d="M543 950q104-42 207 0v233q-103-43-207 5z" fill="#382132"/>
+  <path d="M540 951v237" stroke="#FFF9F1" stroke-width="5"/>
+  <path d="M585 887h27v132l-13-14-14 14z" fill="#D6A94F"/>
+  <text x="540" y="1440" text-anchor="middle" font-family="Arial,sans-serif" font-size="29" fill="#675A64">Bookish accessories for the books you already own.</text>
+  <text x="540" y="1510" text-anchor="middle" font-family="Arial,sans-serif" font-size="22" font-weight="700" letter-spacing="4" fill="#704664">EXPLORE THE SHOP</text>
+  <text x="540" y="1710" text-anchor="middle" font-family="Arial,sans-serif" font-size="23" fill="#675A64">Books are not for sale.</text>
+</svg>
