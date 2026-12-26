@@ -1,0 +1,15 @@
+@import url("./tokens.css");
+
+*{box-sizing:border-box}
+body{margin:0;font-family:var(--font-body);color:var(--color-deep-plum);background:var(--color-warm-cream)}
+.button{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:12px 22px;border:2px solid transparent;border-radius:var(--radius-pill);font-weight:700;text-decoration:none;cursor:pointer}
+.button-primary{background:var(--color-deep-plum);color:white}.button-primary:hover{background:var(--color-berry)}
+.button-primary:focus-visible,.field:focus-visible{outline:3px solid var(--color-gold);outline-offset:3px}
+.button-secondary{background:white;border-color:var(--color-deep-plum);color:var(--color-deep-plum)}
+.button:disabled{background:#E7DCD7;color:#675A64;cursor:not-allowed}
+.field{width:100%;min-height:48px;border:1px solid #BBAEB7;border-radius:var(--radius-sm);padding:12px 14px;background:white;font:16px var(--font-body)}
+.field::placeholder{color:#675A64}.field-error{border:2px solid var(--color-error)}
+.field-label{display:block;margin-bottom:8px;font-size:14px;font-weight:700}
+.error-text{display:block;margin-top:6px;color:var(--color-error);font-size:14px}
+.card{background:white;border:1px solid #E7DCD7;border-radius:var(--radius-md);box-shadow:var(--shadow-card);padding:var(--space-6)}
+.badge{display:inline-flex;padding:6px 12px;border-radius:var(--radius-pill);background:var(--color-soft-sand);font-size:14px;font-weight:700}

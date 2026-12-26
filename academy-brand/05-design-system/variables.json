@@ -1,0 +1,14 @@
+{
+  "color": {
+    "deepPlum": "#382132",
+    "berry": "#704664",
+    "gold": "#D6A94F",
+    "warmCream": "#FFF9F1",
+    "softSand": "#F3E8D9",
+    "mutedInk": "#675A64",
+    "error": "#B42318"
+  },
+  "spacing": [4, 8, 16, 24, 32, 48, 64, 96],
+  "radius": {"small": 8, "medium": 16, "pill": 999},
+  "typography": {"heading": "Playfair Display", "body": "DM Sans"}
+}

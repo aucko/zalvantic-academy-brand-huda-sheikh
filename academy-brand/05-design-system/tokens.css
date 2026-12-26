@@ -1,0 +1,21 @@
+:root {
+  --color-deep-plum:#382132;
+  --color-berry:#704664;
+  --color-gold:#D6A94F;
+  --color-warm-cream:#FFF9F1;
+  --color-soft-sand:#F3E8D9;
+  --color-muted-ink:#675A64;
+  --color-error:#B42318;
+  --space-1:4px;
+  --space-2:8px;
+  --space-3:16px;
+  --space-4:24px;
+  --space-6:32px;
+  --space-8:48px;
+  --radius-sm:8px;
+  --radius-md:16px;
+  --radius-pill:999px;
+  --shadow-card:0 12px 32px rgba(56,33,50,.10);
+  --font-heading:"Playfair Display",Georgia,serif;
+  --font-body:"DM Sans",Arial,sans-serif;
+}
