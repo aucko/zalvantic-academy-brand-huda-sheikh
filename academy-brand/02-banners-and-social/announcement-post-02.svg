@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1080" viewBox="0 0 1080 1080">
+  <rect width="1080" height="1080" fill="#F3E8D9"/>
+  <text x="540" y="200" text-anchor="middle" font-family="Georgia,serif" font-size="35" fill="#704664">02 / 05</text>
+  <text x="540" y="400" text-anchor="middle" font-family="Georgia,serif" font-size="72" font-weight="700" fill="#382132">A little something</text>
+  <text x="540" y="490" text-anchor="middle" font-family="Georgia,serif" font-size="72" font-weight="700" fill="#382132">for your current read.</text>
+  <rect x="180" y="600" width="720" height="170" rx="22" fill="#FFF9F1"/>
+  <text x="540" y="670" text-anchor="middle" font-family="Arial,sans-serif" font-size="30" fill="#704664">BOOKMARKS · COVERS · SLEEVES</text>
+  <text x="540" y="720" text-anchor="middle" font-family="Arial,sans-serif" font-size="23" fill="#675A64">Accessories for the books you already own</text>
+  <text x="540" y="920" text-anchor="middle" font-family="Arial,sans-serif" font-size="26" font-weight="700" letter-spacing="8" fill="#382132">NOVELS VERSE</text>
+</svg>
