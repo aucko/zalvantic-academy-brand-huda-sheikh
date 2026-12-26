@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="360" viewBox="0 0 520 360">
+  <rect width="520" height="360" fill="#FFF9F1"/>
+  <text x="34" y="46" font-family="Arial,sans-serif" font-size="16" font-weight="700" letter-spacing="3" fill="#704664">CONCEPT 03 · PAGE &amp; STAR</text>
+  <path d="M105 110q49-20 99 0v140q-50-24-99-2z" fill="#F3E8D9" stroke="#382132" stroke-width="6"/>
+  <path d="M204 110q49-20 99 0v138q-50-22-99 2z" fill="#F2E6E7" stroke="#382132" stroke-width="6"/>
+  <path d="M202 111v139" stroke="#382132" stroke-width="5"/>
+  <path d="M259 82l9 18 20 3-14 14 3 20-18-10-18 10 3-20-14-14 20-3z" fill="#D6A94F"/>
+  <text x="382" y="165" text-anchor="middle" font-family="Georgia,serif" font-size="22" font-weight="700" fill="#382132">NOVELS</text>
+  <text x="382" y="199" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" font-weight="700" letter-spacing="5" fill="#704664">VERSE</text>
+</svg>
