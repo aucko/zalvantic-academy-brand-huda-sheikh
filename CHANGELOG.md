@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-26 — Eight-week Novel Verse plan
+
+- Added separate Week 01–Week 08 briefs for the NOVELS VERSE brand project.
+- Linked each weekly brief to its existing deliverables and updated the repository guide.
+- Kept the existing asset paths and prototype URL intact.
+
 ## NOVELS VERSE rebrand
 
 - Reframed the project as an accessories-only online shop for readers.
