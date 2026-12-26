@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1080" viewBox="0 0 1080 1080">
+  <rect width="1080" height="1080" fill="#FFF9F1"/>
+  <text x="540" y="180" text-anchor="middle" font-family="Georgia,serif" font-size="35" fill="#704664">04 / 05</text>
+  <text x="540" y="320" text-anchor="middle" font-family="Georgia,serif" font-size="68" font-weight="700" fill="#382132">Thoughtful little extras</text>
+  <g font-family="Arial,sans-serif" font-size="32" fill="#382132">
+    <circle cx="270" cy="470" r="14" fill="#D6A94F"/><text x="320" y="481">Bookmarks to mark the moment</text>
+    <circle cx="270" cy="575" r="14" fill="#D6A94F"/><text x="320" y="586">Covers and sleeves for the journey</text>
+    <circle cx="270" cy="680" r="14" fill="#D6A94F"/><text x="320" y="691">Journals for the lines you love</text>
+  </g>
+  <text x="540" y="840" text-anchor="middle" font-family="Arial,sans-serif" font-size="24" fill="#675A64">NOVELS VERSE sells the accessories—not books.</text>
+  <text x="540" y="930" text-anchor="middle" font-family="Arial,sans-serif" font-size="26" font-weight="700" letter-spacing="8" fill="#704664">NOVELS VERSE</text>
+</svg>
