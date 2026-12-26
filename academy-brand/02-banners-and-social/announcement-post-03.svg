@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1080" viewBox="0 0 1080 1080">
+  <rect width="1080" height="1080" fill="#704664"/>
+  <circle cx="540" cy="500" r="290" fill="#FFF9F1"/>
+  <text x="540" y="250" text-anchor="middle" font-family="Georgia,serif" font-size="35" fill="#F3E8D9">03 / 05</text>
+  <path d="M345 430q93-42 191 0v210q-98-44-191 0z" fill="#F2E6E7"/>
+  <path d="M540 430q98-42 195 0v210q-97-44-195 0z" fill="#382132"/>
+  <path d="M540 431v210" stroke="#FFF9F1" stroke-width="5"/>
+  <path d="M580 385h24v126l-12-13-12 13z" fill="#D6A94F"/>
+  <text x="540" y="820" text-anchor="middle" font-family="Georgia,serif" font-size="50" font-weight="700" fill="#FFF9F1">Make a ritual of it.</text>
+  <text x="540" y="920" text-anchor="middle" font-family="Arial,sans-serif" font-size="26" font-weight="700" letter-spacing="8" fill="#FFF9F1">NOVELS VERSE</text>
+</svg>
