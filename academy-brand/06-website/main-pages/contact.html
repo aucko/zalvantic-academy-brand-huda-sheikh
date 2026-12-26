@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <link rel="icon" href="data:,">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact — NOVELS VERSE</title>
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+  <header class="nav">
+    <a class="brand" href="landing.html" aria-label="NOVELS VERSE home"><span class="brand-mark" aria-hidden="true">✦</span> NOVELS <b>VERSE</b></a>
+    <nav aria-label="Main navigation"><a href="shop.html">Shop</a><a href="about.html">Our story</a><a href="../sub-pages/gift-guide.html">Gift guide</a><a class="nav-cta" href="shop.html">Visit the shop <span aria-hidden="true">↗</span></a></nav>
+  </header>
+  <main>
+    <section class="contact-layout">
+      <div><p class="eyebrow">WE'D LOVE TO HEAR FROM YOU</p><h1>Let's talk books<br>and bookish things.</h1><p class="lede">Questions about an accessory, a gift, or what we do? Send a note and we'll get back to you.</p><p class="no-books">This demo form is not connected to a mailbox and does not send your details.</p></div>
+      <form id="contact-form" novalidate>
+        <label>Your name<input name="name" required autocomplete="name" placeholder="Your name"></label>
+        <label>Email address<input type="email" name="email" required autocomplete="email" placeholder="you@example.com"></label>
+        <label>What can we help with?<select name="topic" required><option value="">Choose a topic</option><option>Product question</option><option>Gift idea</option><option>Order question</option><option>Something else</option></select></label>
+        <label>Your message<textarea name="message" required maxlength="500" placeholder="Write us a little note"></textarea></label>
+        <button class="button primary" type="submit">Send a demo message</button><p class="form-status" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+  <footer><a class="brand" href="landing.html">NOVELS <b>VERSE</b></a><span>Made for readers, wherever they wander.</span><a href="../sub-pages/faq.html">Read the FAQ</a></footer>
+  <script src="../app.js"></script>
+</body>
+</html>
