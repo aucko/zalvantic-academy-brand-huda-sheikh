@@ -1,19 +1,30 @@
-# Week 01 — Brand direction and book-verse logo
+# Week 01 — Create the Novel Verse mark
 
-**Goal:** Establish NOVELS VERSE as a warm, memorable brand for people who love reading, then create its book-inspired visual mark.
+**Level:** Basic  
+**Assignment window:** 02–08 November 2026  
+**Assignment branch name:** `week-1-programme-logo`  
+**Assignment PR title:** `Week 1: Create the programme’s mark`
 
-## Tasks
+This is the first deliverable in the new Novel Verse sequence. It adapts the assignment's identity task to the reader-accessories shop; the brand remains NOVELS VERSE, not Zalvantic Academy.
 
-- Define the audience, brand promise and the fact that the shop sells reading accessories and gifts—not books.
-- Explore several logo directions rooted in books, reading and the idea of a verse or story.
-- Select and refine the book-verse logo; prepare a symbol and reversed version for different backgrounds.
-- Record clear rules for logo spacing, color and legibility.
+## Work completed
+
+- Set the audience as readers and gift shoppers, with a warm, literary tone.
+- Explored book-inspired logo directions and selected the open-book plus ribbon-bookmark concept.
+- Prepared a primary lockup, dark-background variant and standalone symbol.
+- Wrote usage rules for clear space, backgrounds, proportion and small placements.
 
 ## Deliverables
 
-- [Logo concepts, selected mark and usage files](../../01-logo/)
-- A concise rationale for the selected direction and its fit for readers.
+- [Design brief](../../01-logo/design-brief.md)
+- [Logo explorations](../../01-logo/sketches.svg)
+- [Selected primary mark](../../01-logo/final-mark.svg)
+- [Reversed mark](../../01-logo/final-mark-reversed.svg)
+- [Standalone symbol](../../01-logo/final-symbol.svg)
+- [Usage rules](../../01-logo/usage-rules.md)
 
-## Done when
+![NOVELS VERSE logo](../../01-logo/final-mark.svg)
 
-The chosen logo is identifiable at small sizes, works on both light and dark backgrounds, and has documented usage guidance.
+## Completion check
+
+The exported logo set has light and dark-background options, a symbol for compact placements, and written guidance. The design brief and asset pack explicitly position Novel Verse as a shop for accessories and gifts, not books.

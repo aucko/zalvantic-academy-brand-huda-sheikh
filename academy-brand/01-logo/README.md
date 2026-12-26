@@ -1,17 +1,28 @@
-# NOVELS VERSE Logo Pack
+# NOVELS VERSE Logo Pack — Week 01
 
-## Selected direction
+**Task:** Create the brand mark (adapted from the assignment brief for the Novel Verse reader-accessories shop).
 
-The open-book symbol and bookmark ribbon make the reading-accessory focus clear at a glance. The wordmark pairs a literary serif with a compact all-caps brand name.
+## Audience and direction
 
-## Files
+The audience is readers shopping for useful book accessories and bookish gifts. The visual tone is literary, warm and quietly playful. The shop sells accessories—not books—and should not look like a publisher.
 
-- `final-mark.svg` — primary horizontal logo
-- `final-mark-reversed.svg` — logo for dark backgrounds
-- `final-symbol.svg` — square symbol for small placements
-- `concept-01.svg`, `concept-02.svg`, `concept-03.svg` — alternate book-inspired directions
-- `usage-rules.md` — spacing, contrast and misuse guidance
+The selected open-book and ribbon-bookmark mark connects reading to the small objects that support a reading ritual. The plum, cream and gold palette keeps the mark aligned with the rest of the Novel Verse identity.
 
-## Export notes
+## Week 01 deliverables
 
-SVG files are editable vector artwork. Convert the wordmark text to outlines in a vector editor before production use.
+- [Design brief](design-brief.md)
+- [Logo explorations](sketches.svg)
+- [Selected primary mark](final-mark.svg)
+- [Reversed mark for dark backgrounds](final-mark-reversed.svg)
+- [Standalone symbol](final-symbol.svg)
+- [Alternate concepts](concept-01.svg), [concept 2](concept-02.svg), [concept 3](concept-03.svg)
+- [Usage rules](usage-rules.md)
+- [Logo comparison](logo-comparison.svg)
+
+![Selected NOVELS VERSE open-book and bookmark logo](final-mark.svg)
+
+## Export and review
+
+The SVG files are editable vector artwork. Check the wordmark at small sizes, keep the required clear space, and convert text to outlines in a vector editor before production use. Use the symbol alone only where the full name is already visible.
+
+This adapts the assignment's programme-mark task to the existing Novel Verse shop; it does not claim a Zalvantic endorsement or a partnership lockup.
